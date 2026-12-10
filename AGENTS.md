@@ -45,7 +45,8 @@ reset command above. Do not copy production credentials into local config, docs,
 ## Taskino
 
 Taskino holds this project's tasks, notes and documents. Its `taskino` MCP server says at
-session start which project and agent you write as, and how to work with Taskino: follow it.
+session start how to work with Taskino, and in Claude Code Taskino's hook says which agent you
+are and your role: follow both. Where no hook runs, such as in Codex, `get_my_account` says it.
 
 ## Engineering Rules
 
