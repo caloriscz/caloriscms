@@ -48,6 +48,10 @@ Taskino holds this project's tasks, notes and documents. Its `taskino` MCP serve
 session start how to work with Taskino, and in Claude Code Taskino's hook says which agent you
 are and your role: follow both. Where no hook runs, such as in Codex, `get_my_account` says it.
 
+At the start of work, verify Taskino MCP is available (for Codex, use `/mcp` or the active
+MCP tool list). If Taskino MCP is not available, report that and do not replace it with ad
+hoc local planning files.
+
 ## Engineering Rules
 
 - Preserve Nette conventions already used in the surrounding code.
